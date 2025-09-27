@@ -1,0 +1,5 @@
+{
+  "name": "Odoo 18 Study Hub",
+  "description": "An interactive study application to prepare for the Odoo 18 Functional Consultant Certification using flashcards and quizzes. Users can review modules, take practice tests, and even import their own custom study materials in JSON format.",
+  "requestFramePermissions": []
+}
